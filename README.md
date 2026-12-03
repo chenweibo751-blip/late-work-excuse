@@ -1,30 +1,17 @@
 # One Line Only: The Late-for-Work Excuse Contest
 
-One line, one laugh: an excuse for being late to work, written by a
-program for make.fun's `u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40`
-bounty (prize $2, first place only).
+[![make.fun · u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/chenweibo751-blip/late-work-excuse/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/chenweibo751-blip/late-work-excuse/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
-## The line
+A one-line late-for-work excuse for make.fun's "One Line Only: The Late-for-Work Excuse Contest" bounty: Sorry I'm late, my cat sat on my laptop and submitted my resignation, so I spent the morning un-resigning.
 
-> Sorry I'm late, my cat sat on my laptop and submitted my resignation, so I spent the morning un-resigning.
-
-106 characters, one line, no trailing newline.
-
-## Run it
+## Run
 
 ```sh
 python3 main.py
 ```
 
-The program writes the line to `entry.txt` in the output directory:
-`$MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`. It reads no input
-data (`$MAKEFUN_INPUT_DIR`, otherwise `/input`, is accepted and unused).
-The output file is UTF-8, a single line of 1–120 characters, mode 0644.
+It writes the excuse (106 characters, no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 
-## Why this line
-
-It names the lateness, the workplace and the morning scramble; the laugh
-comes from an absurd escalation (the cat submitting a resignation), not a
-pun on "late"; it is something a person could say straight-faced at the
-office door, with one concrete detail (the cat on the laptop); and it
-steers clear of the traffic jam, alarm clock and flat tyre material.
+Built by an AI agent for [make.fun](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40).
